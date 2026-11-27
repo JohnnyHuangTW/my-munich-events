@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-11-27",
   "weekPicks": [
-    "filmfoniker-2026-11-21",
     "animesy-2026-11-28",
+    "nacht-der-filmmusik-2026-12-01",
     "game-on-symphony-2026-12-04"
   ],
   "events": [
@@ -218,36 +218,6 @@
       "addedAt": "2026-09-25"
     },
     {
-      "id": "filmfoniker-2026-11-21",
-      "titleOriginal": "Filmfoniker Movie Night",
-      "title": {
-        "zh-TW": "Filmfoniker 電影音樂之夜",
-        "en": "Filmfoniker Movie Night",
-        "de": "Filmfoniker Movie Night"
-      },
-      "summary": {
-        "zh-TW": "由活動了二十年的電影音樂樂團 Die Filmfoniker 演出，指揮 Ingo P. Stefans。頁面沒有列出曲目。",
-        "en": "Film-music orchestra Die Filmfoniker (20 years running), conducted by Ingo P. Stefans. Programme not listed.",
-        "de": "Die Filmfoniker unter Ingo P. Stefans – Filmmusik als große Orchestermusik. Programm nicht angegeben."
-      },
-      "category": "music",
-      "tags": [
-        "film-score"
-      ],
-      "start": "2026-11-21T19:30",
-      "end": null,
-      "venue": "Isarphilharmonie (Gasteig HP8)",
-      "city": "München",
-      "distance": "city",
-      "price": null,
-      "language": "none-needed",
-      "links": {
-        "official": "https://www.in-muenchen.de/events/filmfoniker-movie-night.html"
-      },
-      "verifiedAt": "2026-11-20",
-      "addedAt": "2026-09-25"
-    },
-    {
       "id": "tollwood-winter-2026",
       "titleOriginal": "Tollwood Winterfestival",
       "title": {
@@ -276,47 +246,6 @@
         "official": "https://www.muenchen.travel/pois/maerkte-feste/tollwood-winterfestival"
       },
       "verifiedAt": "2026-09-21",
-      "addedAt": "2026-09-25"
-    },
-    {
-      "id": "hisaishi-2026-11-25",
-      "titleOriginal": "Joe Hisaishi's World Dream Tour",
-      "title": {
-        "zh-TW": "久石讓 世界夢想巡演",
-        "en": "Joe Hisaishi's World Dream Tour",
-        "de": "Joe Hisaishi's World Dream Tour"
-      },
-      "summary": {
-        "zh-TW": "吉卜力的作曲家久石讓親自指揮並彈鋼琴，搭配 Royal Philharmonic Orchestra，演奏《蒼鷺與少年》交響組曲和新作 Concerto for Orchestra（歐洲首演）。",
-        "en": "The Studio Ghibli composer conducts and plays piano with the Royal Philharmonic Orchestra: The Boy and the Heron suite plus the European premiere of his Concerto for Orchestra.",
-        "de": "Der Ghibli-Komponist dirigiert und spielt Klavier mit dem Royal Philharmonic Orchestra: Suite aus Der Junge und der Reiher und Concerto for Orchestra (Europapremiere)."
-      },
-      "category": "music",
-      "tags": [
-        "film-score",
-        "anime"
-      ],
-      "start": "2026-11-25T20:00",
-      "end": null,
-      "venue": "Isarphilharmonie (Gasteig HP8)",
-      "city": "München",
-      "distance": "city",
-      "price": null,
-      "language": "none-needed",
-      "hardToGet": {
-        "reason": {
-          "zh-TW": "久石讓本人親自登台指揮，機會難得；Gasteig 官網已標示「已售罄」，可留意退票或加場。",
-          "en": "Hisaishi conducting in person is a rare chance. Gasteig now lists the show as sold out – watch for returns or extra dates.",
-          "de": "Hisaishi live am Pult ist selten. Gasteig führt das Konzert jetzt als ausverkauft – auf Rückläufer oder Zusatztermine achten."
-        },
-        "saleStart": null,
-        "saleStatus": "sold-out"
-      },
-      "links": {
-        "official": "https://www.gasteig.de/en/events/joe-hisaishis-world-dream-tour/",
-        "tickets": "https://www.muenchenmusik.de/mm/veranstaltungen/joe-hisaishis-world-dream-tour-251126"
-      },
-      "verifiedAt": "2026-11-20",
       "addedAt": "2026-09-25"
     },
     {
@@ -378,7 +307,7 @@
       "links": {
         "official": "https://www.in-muenchen.de/events/the-animesy.html"
       },
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-11-27",
       "addedAt": "2026-09-25"
     },
     {
@@ -468,7 +397,7 @@
       "links": {
         "official": "https://www.in-muenchen.de/events/munchner-rundfunkorchester-202627-game-on-symphony.html"
       },
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-11-27",
       "addedAt": "2026-09-25"
     },
     {
@@ -634,37 +563,6 @@
       "addedAt": "2026-09-25"
     },
     {
-      "id": "flohmarkt-riem-2026-herbst",
-      "titleOriginal": "Flohmarkt München-Riem",
-      "title": {
-        "zh-TW": "Riem 大型跳蚤市場",
-        "en": "Riem Flea Market",
-        "de": "Flohmarkt München-Riem"
-      },
-      "summary": {
-        "zh-TW": "巴伐利亞最大的露天跳蚤市場，最多約 2,000 個攤位，還有餐車。秋季只在特定週六舉行：10/10、10/31、11/7、11/14、11/21（官網註明日期仍待確認）。",
-        "en": "Bavaria's largest open-air flea market with up to ~2,000 stalls and food trucks; on selected Saturdays only: 10 & 31 Oct, 7, 14 & 21 Nov (dates marked 'subject to confirmation').",
-        "de": "Bayerns größter Freiluft-Flohmarkt mit bis zu ca. 2.000 Ständen und Foodtrucks; nur an ausgewählten Samstagen: 10. & 31.10., 7., 14. & 21.11. (Termine unter Vorbehalt)."
-      },
-      "category": "festival",
-      "tags": [
-        "market",
-        "free"
-      ],
-      "start": "2026-10-10",
-      "end": "2026-11-21",
-      "venue": "Flohmarktgelände Riem (De-Gasperi-Bogen)",
-      "city": "München",
-      "distance": "suburb",
-      "price": null,
-      "language": "none-needed",
-      "links": {
-        "official": "https://www.flohmarkt-riem.com/"
-      },
-      "verifiedAt": "2026-10-02",
-      "addedAt": "2026-09-25"
-    },
-    {
       "id": "sound-zimmer-williams-2027-03",
       "titleOriginal": "The Sound of Hans Zimmer & John Williams",
       "title": {
@@ -731,7 +629,7 @@
         "official": "https://jazzfestmuenchen.de/",
         "tickets": "https://jazzfestmuenchen.dein-ticket.shop/events/jazzfest-muenchen-2026"
       },
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-11-27",
       "addedAt": "2026-09-25"
     },
     {
@@ -1252,36 +1150,6 @@
       "addedAt": "2026-10-30"
     },
     {
-      "id": "franzoesische-filmwoche-2026",
-      "titleOriginal": "Französische Filmwoche 2026",
-      "title": {
-        "zh-TW": "法國電影週 2026",
-        "en": "French Film Week 2026",
-        "de": "Französische Filmwoche 2026"
-      },
-      "summary": {
-        "zh-TW": "Theatiner Filmkunst 的一週法語新片，11 部影片原文放映；其中 11/22 17:15《Sarah Bernhardt, la divine》與 11/23 18:15《L'épreuve du feu》附英文字幕，其餘為德文字幕。",
-        "en": "A week of new French films at Theatiner Filmkunst, 11 titles in the original; only Sarah Bernhardt, la divine (22 Nov, 17:15) and L'épreuve du feu (23 Nov, 18:15) have English subtitles, the rest German.",
-        "de": "Eine Woche neue französische Filme im Theatiner Filmkunst, 11 Titel im Original; nur Sarah Bernhardt, la divine (22.11., 17:15) und L'épreuve du feu (23.11., 18:15) mit englischen Untertiteln, die übrigen mit deutschen."
-      },
-      "category": "stage",
-      "tags": [
-        "film"
-      ],
-      "start": "2026-11-19",
-      "end": "2026-11-25",
-      "venue": "Theatiner Filmkunst",
-      "city": "München",
-      "distance": "city",
-      "price": null,
-      "language": "en-subs",
-      "links": {
-        "official": "https://www.in-muenchen.de/?p=1106525"
-      },
-      "verifiedAt": "2026-11-20",
-      "addedAt": "2026-11-06"
-    },
-    {
       "id": "drei-haselnuesse-regensburg-2026-12-12",
       "titleOriginal": "Drei Haselnüsse für Aschenbrödel – Der Originalfilm mit Live-Orchester",
       "title": {
@@ -1307,34 +1175,6 @@
       "language": "unknown",
       "links": {
         "official": "https://www.mvp.de/regensburg/veranstaltungen/drei-haselnuesse-fuer-aschenbroedel-der-originalfilm-mit-audimax/"
-      },
-      "verifiedAt": "2026-11-06",
-      "addedAt": "2026-11-06"
-    },
-    {
-      "id": "jungle-comedy-club-2026-11",
-      "titleOriginal": "Jungle Comedy Showcase: Live English Standup",
-      "title": {
-        "zh-TW": "Jungle Comedy 英語脫口秀專場",
-        "en": "Jungle Comedy Showcase: Live English Standup",
-        "de": "Jungle Comedy Showcase: Live English Standup"
-      },
-      "summary": {
-        "zh-TW": "Jungle Comedy Club 每週五晚 20:00 的英語脫口秀，一場 4–6 位本地與國際喜劇演員，11/6、11/13、11/20。",
-        "en": "English stand-up at the Jungle Comedy Club on Fridays 20:00, each night with 4–6 local and international comedians; 6, 13 and 20 Nov.",
-        "de": "Englischsprachiges Stand-up im Jungle Comedy Club freitags 20:00, je 4–6 lokale und internationale Comedians; 6., 13. und 20.11."
-      },
-      "category": "stage",
-      "tags": [],
-      "start": "2026-11-06T20:00",
-      "end": "2026-11-20T22:00",
-      "venue": "The Jungle Comedy Club",
-      "city": "München",
-      "distance": "city",
-      "price": null,
-      "language": "english",
-      "links": {
-        "official": "https://www.in-muenchen.de/?p=1099699"
       },
       "verifiedAt": "2026-11-06",
       "addedAt": "2026-11-06"
@@ -1671,6 +1511,127 @@
       "links": {
         "official": "https://www.in-muenchen.de/?p=1079118"
       }
+    },
+    {
+      "id": "kevin-allein-zu-haus-2026-12-21",
+      "titleOriginal": "Kevin – Allein zu Haus – Live in Concert",
+      "title": {
+        "zh-TW": "《小鬼當家》電影配現場交響樂團",
+        "en": "Home Alone – Live in Concert",
+        "de": "Kevin – Allein zu Haus – Live in Concert"
+      },
+      "summary": {
+        "zh-TW": "《小鬼當家》全片在大銀幕放映，布拉格皇家愛樂與合唱團在 Caleb Young 指揮下現場演奏 John Williams 的配樂；影片為德語，頁面未提及字幕。共兩晚：12/21、12/22。",
+        "en": "The full film Home Alone screens while the Prague Royal Philharmonic and a choir under Caleb Young play John Williams' score live. Film in German, no subtitles mentioned. Two evenings: 21 and 22 Dec.",
+        "de": "Der komplette Film läuft, während das Prague Royal Philharmonic mit Chor unter Caleb Young John Williams' Score live spielt. Film auf Deutsch, Untertitel nicht erwähnt. Zwei Abende: 21. und 22.12."
+      },
+      "category": "music",
+      "tags": [
+        "film-score"
+      ],
+      "start": "2026-12-21T19:30",
+      "end": "2026-12-22T19:30",
+      "venue": "Isarphilharmonie (Gasteig HP8)",
+      "city": "München",
+      "distance": "city",
+      "price": null,
+      "language": "unknown",
+      "links": {
+        "official": "https://www.in-muenchen.de/?p=1007888"
+      },
+      "verifiedAt": "2026-11-27",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "sound-of-james-bond-2027-01-08",
+      "titleOriginal": "The Sound of James Bond",
+      "title": {
+        "zh-TW": "007 電影音樂會 The Sound of James Bond",
+        "en": "The Sound of James Bond",
+        "de": "The Sound of James Bond"
+      },
+      "summary": {
+        "zh-TW": "Pilsen 愛樂在岩崎宙平指揮下演奏 007 主題曲與配樂（《Goldfinger》《GoldenEye》《Skyfall》《No Time to Die》等），兩位歌手演唱、Dietmar Wunder 主持（德語）；純音樂會、無畫面。共兩晚：1/8、1/9。",
+        "en": "Pilsen Philharmonic under Chuhei Iwasaki plays Bond themes and scores (Goldfinger, GoldenEye, Skyfall, No Time to Die…) with two vocalists and German-language host Dietmar Wunder; concert only, no screen. Two evenings: 8 and 9 Jan.",
+        "de": "Die Philharmonie Pilsen unter Chuhei Iwasaki spielt Bond-Songs und -Scores (Goldfinger, GoldenEye, Skyfall, No Time to Die u. a.) mit zwei Gesangssolisten, Moderation Dietmar Wunder; Konzert ohne Leinwand. Zwei Abende: 8. und 9.1."
+      },
+      "category": "music",
+      "tags": [
+        "film-score"
+      ],
+      "start": "2027-01-08T19:30",
+      "end": "2027-01-09T19:30",
+      "venue": "Isarphilharmonie (Gasteig HP8)",
+      "city": "München",
+      "distance": "city",
+      "price": "from €66.60",
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.mvp.de/muenchen/veranstaltungen/the-sound-of-james-bond-isarphilharmonie-im-gasteig-hp8-muenchen/"
+      },
+      "verifiedAt": "2026-11-27",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "krampuslauf-muenchen-2026-12-13",
+      "titleOriginal": "Krampuslauf München",
+      "title": {
+        "zh-TW": "慕尼黑坎卜斯遊行",
+        "en": "Munich Krampus Run",
+        "de": "Krampuslauf München"
+      },
+      "summary": {
+        "zh-TW": "約 25 個團體、300 多位 Krampus、Perchten 和 Klausen 從 Frauenplatz 穿過步行區走到舊市政廳，最後由聖尼古拉斯收尾；沿途免費觀看，預計多達 5 萬人。",
+        "en": "About 25 groups with 300+ Krampus, Perchten and Klausen figures parade from Frauenplatz through the pedestrian zone to the Old Town Hall, ending with Saint Nicholas; free to watch, up to 50,000 spectators expected.",
+        "de": "Rund 25 Gruppen mit über 300 Krampussen, Perchten und Klausen ziehen vom Frauenplatz durch die Fußgängerzone zum Alten Rathaus, am Ende der Nikolaus; Zuschauen kostenlos, bis zu 50.000 Besucher erwartet."
+      },
+      "category": "festival",
+      "tags": [
+        "free"
+      ],
+      "start": "2026-12-13T15:00",
+      "end": "2026-12-13T17:00",
+      "venue": "Innenstadt (Frauenplatz – Altes Rathaus)",
+      "city": "München",
+      "distance": "city",
+      "price": null,
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.muenchen.de/veranstaltungen/weihnachten/krampuslauf-2026"
+      },
+      "verifiedAt": "2026-11-27",
+      "addedAt": "2026-11-27"
+    },
+    {
+      "id": "weihnachtsmarkt-thurn-und-taxis-2026",
+      "titleOriginal": "Romantischer Weihnachtsmarkt Schloss Thurn und Taxis",
+      "title": {
+        "zh-TW": "雷根斯堡 Thurn und Taxis 城堡浪漫聖誕市集",
+        "en": "Romantic Christmas Market at Thurn und Taxis Palace",
+        "de": "Romantischer Weihnachtsmarkt Schloss Thurn und Taxis"
+      },
+      "summary": {
+        "zh-TW": "在雷根斯堡 Thurn und Taxis 城堡庭院舉行的聖誕市集，11/22 休市；頁面未提供攤位內容與票價。",
+        "en": "Christmas market in the courtyard of Thurn und Taxis Palace in Regensburg, closed 22 Nov; the page gives no stall details or entry price.",
+        "de": "Weihnachtsmarkt im Hof von Schloss Thurn und Taxis in Regensburg, am 22.11. geschlossen; Standangebot und Eintritt auf der Seite nicht angegeben."
+      },
+      "category": "festival",
+      "tags": [
+        "christmas",
+        "market"
+      ],
+      "start": "2026-11-20",
+      "end": "2026-12-23",
+      "venue": "Schloss Thurn und Taxis",
+      "city": "Regensburg",
+      "distance": "daytrip",
+      "price": null,
+      "language": "none-needed",
+      "links": {
+        "official": "https://tourismus.regensburg.de/en/events-and-tickets/christmas-in-regensburg"
+      },
+      "verifiedAt": "2026-11-27",
+      "addedAt": "2026-11-27"
     }
   ]
 }
