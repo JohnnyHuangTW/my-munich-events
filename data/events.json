@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-11",
   "weekPicks": [
-    "game-on-symphony-2026-12-04",
-    "drei-haselnuesse-regensburg-2026-12-12",
-    "winter-rooftop-marienhof-2026-12-04"
+    "kevin-allein-zu-haus-2026-12-21",
+    "drei-haselnuesse-muenchen-2026-12-27",
+    "tollwood-winter-2026"
   ],
   "events": [
     {
@@ -31,7 +31,7 @@
       "links": {
         "official": "https://www.kunsthalle-muc.de/barcelona/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -59,7 +59,7 @@
       "links": {
         "official": "https://www.lenbachhaus.de/en/program/exhibitions/details/maria-jarema"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -90,7 +90,7 @@
       "links": {
         "official": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/weihnachtsdorf-der-residenz"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -122,7 +122,7 @@
       "links": {
         "official": "https://www.muenchen.de/christkindlmarkt"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -153,7 +153,7 @@
       "links": {
         "official": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/pink-christmas"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -184,7 +184,7 @@
       "links": {
         "official": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/muenchner-adventsspektakel"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -215,7 +215,7 @@
       "links": {
         "official": "https://www.muenchen.de/veranstaltungen/tollwood-winterfestival-2026"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -246,37 +246,7 @@
       "links": {
         "official": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/maerchenbazar"
       },
-      "verifiedAt": "2026-12-04",
-      "addedAt": "2026-09-25"
-    },
-    {
-      "id": "game-on-symphony-2026-12-04",
-      "titleOriginal": "Münchner Rundfunkorchester: Game On Symphony",
-      "title": {
-        "zh-TW": "電玩交響音樂會",
-        "en": "Game On Symphony",
-        "de": "Game On Symphony"
-      },
-      "summary": {
-        "zh-TW": "慕尼黑廣播樂團的電玩音樂系列，本場演奏《魔獸世界》、《異塵餘生》等遊戲配樂，James Aaron Hardwick 指揮，Twitch 同步直播。",
-        "en": "The Munich Radio Orchestra's video-game music series: music from World of Warcraft, Fallout and more, conducted by James Aaron Hardwick, livestreamed on Twitch.",
-        "de": "Videospielmusik mit dem Münchner Rundfunkorchester: Musik aus World of Warcraft, Fallout u. a., Leitung James Aaron Hardwick, live auf Twitch."
-      },
-      "category": "music",
-      "tags": [
-        "game-music"
-      ],
-      "start": "2026-12-04T19:30",
-      "end": null,
-      "venue": "Backstage Arena",
-      "city": "München",
-      "distance": "city",
-      "price": null,
-      "language": "none-needed",
-      "links": {
-        "official": "https://www.in-muenchen.de/events/munchner-rundfunkorchester-202627-game-on-symphony.html"
-      },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -307,7 +277,7 @@
         "official": "https://www.in-muenchen.de/events/anime-reimagined.html",
         "tickets": "https://www.magnus-baumgartl.com/event-details/munchen-anime-reimagined"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -335,7 +305,7 @@
       "links": {
         "official": "https://www.hausderkunst.de/en/eintauchen/tomas-saraceno"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -347,27 +317,26 @@
         "de": "The Legend of Zelda 40th Anniversary Concert"
       },
       "summary": {
-        "zh-TW": "薩爾達 40 週年巡迴音樂會。官方頁面仍寫德國等場次「規劃中」；已公布的有美加、澳洲、倫敦、斯德哥爾摩、愛丁堡、格拉斯哥（2027），多場已售罄。",
-        "en": "Zelda 40th-anniversary concert tour. Germany is still only \"in planning\"; announced so far are US/Canada, Australia, London, Stockholm, Edinburgh and Glasgow (2027), many already sold out.",
-        "de": "Zelda-Jubiläumstour. Deutschland ist weiter nur „in Planung“; bisher US/Kanada, Australien, London, Stockholm, Edinburgh, Glasgow (2027), viele ausverkauft."
+        "zh-TW": "薩爾達 40 週年巡迴音樂會，由 hr-Sinfonieorchester Frankfurt 演奏系列配樂；德國唯一一站在法蘭克福 Alte Oper：2027/9/10 20:00、9/11 15:30 與 20:00。倫敦、阿姆斯特丹、巴黎等多站已售罄，慕尼黑未列入。",
+        "en": "Zelda 40th-anniversary concert tour played by the hr-Sinfonieorchester Frankfurt; the only German stop is the Alte Oper Frankfurt: 10 Sep 2027 20:00, 11 Sep 15:30 and 20:00. London, Amsterdam, Paris and many others are sold out; no Munich date.",
+        "de": "Zelda-Jubiläumstour mit dem hr-Sinfonieorchester Frankfurt; einzige deutsche Station ist die Alte Oper Frankfurt: 10.9.2027 20:00, 11.9. 15:30 und 20:00. London, Amsterdam, Paris u. v. m. ausverkauft; kein München-Termin."
       },
       "category": "gaming",
       "tags": [
         "game-music"
       ],
-      "start": null,
-      "end": null,
-      "tba": true,
-      "venue": "TBA",
-      "city": "TBA",
+      "start": "2027-09-10T20:00",
+      "end": "2027-09-11",
+      "venue": "Alte Oper",
+      "city": "Frankfurt am Main",
       "distance": "daytrip",
       "price": null,
       "language": "none-needed",
       "hardToGet": {
         "reason": {
-          "zh-TW": "德國場次尚未公布，建議訂閱官方通知，一公布就能搶票。",
-          "en": "German dates not announced yet – subscribe to official updates to be first in line.",
-          "de": "Deutsche Termine noch offen – Newsletter abonnieren, um früh dabei zu sein."
+          "zh-TW": "德國唯一場次（法蘭克福，慕尼黑約 3–3.5 小時車程）；其他城市幾乎全數售罄，開賣時間依場館而定，建議密切關注。",
+          "en": "Only German stop (Frankfurt, ~3–3.5 h by train); most other cities sold out, sale timing depends on the venue – watch closely.",
+          "de": "Einziger Deutschland-Termin (Frankfurt, ca. 3–3,5 h Zug); fast alle anderen Städte ausverkauft, Vorverkauf je nach Spielstätte – genau beobachten."
         },
         "saleStart": null,
         "saleStatus": "announced"
@@ -375,7 +344,7 @@
       "links": {
         "official": "https://zelda.gameconcerts.com/de/"
       },
-      "verifiedAt": "2026-10-02",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -407,7 +376,7 @@
       "links": {
         "official": "https://www.christkindlesmarkt.de/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -438,7 +407,7 @@
       "links": {
         "official": "https://www.augsburg.de/freizeit/feste-und-maerkte/christkindlesmarkt"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -477,7 +446,7 @@
       "links": {
         "official": "https://www.muenchenmusik.de/me/veranstaltungen/sound-hans-zimmer-john-williams-202627"
       },
-      "verifiedAt": "2026-10-23",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -505,7 +474,7 @@
       "links": {
         "official": "https://smaek.de/ausstellungen/aegypten-geschichte-und-modernitaet/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -533,7 +502,7 @@
       "links": {
         "official": "https://www.lenbachhaus.de/en/program/exhibitions/details/ueber-die-welt-hinaus-der-blaue-reiter"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -565,37 +534,7 @@
       "links": {
         "official": "https://www.salzburg.info/en/salzburg/advent/salzburg-christmas-market"
       },
-      "verifiedAt": "2026-12-04",
-      "addedAt": "2026-09-25"
-    },
-    {
-      "id": "krampuslauf-salzburg-2026-12-05",
-      "titleOriginal": "Krampuslauf am Dom- und Residenzplatz",
-      "title": {
-        "zh-TW": "薩爾茲堡坎卜斯遊行",
-        "en": "Salzburg Krampus Run",
-        "de": "Salzburger Krampuslauf"
-      },
-      "summary": {
-        "zh-TW": "阿爾卑斯傳統民俗：多個戴著獸角面具、扮成惡魔 Krampus 和 Perchten 的團體在主教座堂廣場遊行表演，時間可能微調。",
-        "en": "Alpine folklore: several costumed Krampus and Perchten groups (horned demon figures) parade and perform on the cathedral square; times may shift slightly.",
-        "de": "Alpenländisches Brauchtum: mehrere Krampus- und Perchtengruppen ziehen über Dom- und Residenzplatz; Zeiten unter Vorbehalt."
-      },
-      "category": "nearby",
-      "tags": [
-        "free"
-      ],
-      "start": "2026-12-05T19:00",
-      "end": "2026-12-05T20:30",
-      "venue": "Domplatz & Residenzplatz",
-      "city": "Salzburg",
-      "distance": "daytrip",
-      "price": null,
-      "language": "none-needed",
-      "links": {
-        "official": "https://krampusse.org/termine-2026-27/"
-      },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -625,7 +564,7 @@
       "links": {
         "official": "https://www.muenchner-stadtmuseum.de/sammlungen/filmmuseum/filmreihen/humphrey-bogart"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -653,7 +592,7 @@
       "links": {
         "official": "https://www.museum-fuenf-kontinente.de/besuch/ausstellungen/vorschau/kabuki-schauspiel-drucke-fankultur"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-09-25"
     },
     {
@@ -683,7 +622,7 @@
       "links": {
         "official": "https://www.in-muenchen.de/events/liebe-braucht-keine-ferien-in-concert.html"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-10-02"
     },
     {
@@ -711,7 +650,7 @@
       "links": {
         "official": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/stonehenge-uralte-geheimnisse-neue-entdeckungen"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-10-02"
     },
     {
@@ -732,7 +671,7 @@
         "market",
         "anime"
       ],
-      "start": "2026-12-13",
+      "start": "2026-12-13T10:00",
       "end": null,
       "venue": "Alte Kongresshalle",
       "city": "München",
@@ -742,7 +681,7 @@
       "links": {
         "official": "https://www.in-muenchen.de/?p=646799"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-10-02"
     },
     {
@@ -774,7 +713,7 @@
         "official": "https://www.in-muenchen.de/events/japanische-filmreihe.html",
         "tickets": "https://www.muenchenticket.de/event/japanische-filmreihe-2026-36047/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-10-02"
     },
     {
@@ -813,7 +752,7 @@
       "links": {
         "official": "https://www.br-chor.de/konzerte/26-27-video-game-music/"
       },
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-10-09"
     },
     {
@@ -871,7 +810,7 @@
       "links": {
         "official": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/tropische-schmetterlinge"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-10-16"
     },
     {
@@ -934,7 +873,7 @@
         "official": "https://www.in-muenchen.de/events/star-wars-in-concert-neue-hoffnung.html",
         "tickets": "https://www.muenchenticket.de/event/star-wars-in-concert-38213/448275"
       },
-      "verifiedAt": "2026-10-30",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-10-30"
     },
     {
@@ -994,7 +933,7 @@
       "links": {
         "official": "https://www.mvp.de/regensburg/veranstaltungen/drei-haselnuesse-fuer-aschenbroedel-der-originalfilm-mit-audimax/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-06"
     },
     {
@@ -1050,7 +989,7 @@
       "links": {
         "official": "https://www.in-muenchen.de/?p=1095584"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-06"
     },
     {
@@ -1121,7 +1060,7 @@
         "official": "https://www.in-muenchen.de/events/der-herr-der-ringe-die-gefahrten.html",
         "tickets": "https://www.muenchenticket.de/event/der-herr-der-ringe-die-gefahrten/445111?campaign=3039"
       },
-      "verifiedAt": "2026-11-13",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-13"
     },
     {
@@ -1179,7 +1118,7 @@
       "links": {
         "official": "https://www.pinakothek.de/en/liaisons-francaises"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-13"
     },
     {
@@ -1207,7 +1146,7 @@
       "links": {
         "official": "https://www.pinakothek-der-moderne.de/en/exhibitions/die-nacht-beruehrt-die-erde/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-13"
     },
     {
@@ -1236,7 +1175,7 @@
         "official": "https://bergson.com/en/event/mustafa-algiyadi-almost-legal-alien-13-december-2026",
         "tickets": "https://tickets.bergson.com/en/buyingflow/tickets/17086/42824/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-13"
     },
     {
@@ -1268,7 +1207,7 @@
       "links": {
         "official": "https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/winterzauber-auf-dem-viktualienmarkt"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-20"
     },
     {
@@ -1280,9 +1219,9 @@
         "de": "Maria Stuarda – Bayerische Staatsoper (Neuproduktion)"
       },
       "summary": {
-        "zh-TW": "多尼采蒂歌劇新製作首演，Francesco Micheli 導演、Martin Rajna 指揮，Marina Rebeka 飾瑪麗亞·斯圖亞達、Anastasia Bartoli 飾伊莉莎白；義大利文演唱，附德、英文字幕；12/20 首演，另有 12/23、12/27、12/30、1/2 場次。",
-        "en": "Premiere of Donizetti's opera, directed by Francesco Micheli, conducted by Martin Rajna, with Marina Rebeka (Maria Stuarda) and Anastasia Bartoli (Elisabetta); sung in Italian with German and English surtitles; 20 Dec premiere, further dates 23, 27, 30 Dec and 2 Jan.",
-        "de": "Premiere von Donizettis Oper in der Regie von Francesco Micheli, Dirigent Martin Rajna, mit Marina Rebeka (Maria Stuarda) und Anastasia Bartoli (Elisabetta); Italienisch mit deutschen und englischen Übertiteln; Premiere 20.12., weitere Termine 23., 27., 30.12. und 2.1."
+        "zh-TW": "多尼采蒂歌劇新製作，Francesco Micheli 導演、Martin Rajna 指揮，Marina Rebeka 飾瑪麗亞·斯圖亞達、Anastasia Bartoli 飾伊莉莎白；義大利文演唱，附德、英文字幕；12/20 首演已售罄，另有 12/23、12/27、12/30、1/2 場次（2027 年 7 月歌劇節再演）。",
+        "en": "New production of Donizetti's opera, directed by Francesco Micheli, conducted by Martin Rajna, with Marina Rebeka (Maria Stuarda) and Anastasia Bartoli (Elisabetta); sung in Italian with German and English surtitles; the 20 Dec premiere is sold out, further dates 23, 27, 30 Dec and 2 Jan (revival in July 2027).",
+        "de": "Neuproduktion von Donizettis Oper in der Regie von Francesco Micheli, Dirigent Martin Rajna, mit Marina Rebeka (Maria Stuarda) und Anastasia Bartoli (Elisabetta); Italienisch mit deutschen und englischen Übertiteln; Premiere am 20.12. ausverkauft, weitere Termine 23., 27., 30.12. und 2.1. (Wiederaufnahme Juli 2027)."
       },
       "category": "stage",
       "tags": [],
@@ -1296,38 +1235,7 @@
       "links": {
         "official": "https://www.in-muenchen.de/?p=1095572"
       },
-      "verifiedAt": "2026-12-04",
-      "addedAt": "2026-11-20"
-    },
-    {
-      "id": "freitagsmusik-oboe-lutherkirche-2026-12-04",
-      "titleOriginal": "FreitagsMusik – „Himmlische Klänger im Kerzenschein“",
-      "title": {
-        "zh-TW": "週五音樂會《燭光中的天籟》（雙簧管與英國管）",
-        "en": "FreitagsMusik – Heavenly Sounds by Candlelight (oboe)",
-        "de": "FreitagsMusik – „Himmlische Klänger im Kerzenschein“"
-      },
-      "summary": {
-        "zh-TW": "Dirk-Michael Kirsch 以雙簧管與英國管、Klaus Geitner 以箱型管風琴，演奏 Homilius、Telemann、Rathgeber 等人的作品；免費入場。",
-        "en": "Dirk-Michael Kirsch (oboe and cor anglais) and Klaus Geitner (chest organ) play works by Homilius, Telemann, Rathgeber and others; free admission.",
-        "de": "Dirk-Michael Kirsch (Oboe und Englischhorn) und KMD Klaus Geitner (Truhenorgel) spielen Werke von Homilius, Telemann, Rathgeber u. a.; Eintritt frei."
-      },
-      "category": "music",
-      "tags": [
-        "oboe",
-        "free"
-      ],
-      "start": "2026-12-04T19:00",
-      "end": "2026-12-04T20:00",
-      "venue": "Lutherkirche München-Giesing",
-      "city": "München",
-      "distance": "city",
-      "price": null,
-      "language": "none-needed",
-      "links": {
-        "official": "https://www.in-muenchen.de/?p=1079118"
-      },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-20"
     },
     {
@@ -1357,7 +1265,7 @@
       "links": {
         "official": "https://www.in-muenchen.de/?p=1007888"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-27"
     },
     {
@@ -1387,7 +1295,7 @@
       "links": {
         "official": "https://www.mvp.de/muenchen/veranstaltungen/the-sound-of-james-bond-isarphilharmonie-im-gasteig-hp8-muenchen/"
       },
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-27"
     },
     {
@@ -1417,7 +1325,7 @@
       "links": {
         "official": "https://www.muenchen.de/veranstaltungen/weihnachten/krampuslauf-2026"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-27"
     },
     {
@@ -1448,7 +1356,7 @@
       "links": {
         "official": "https://www.wm-tut.de"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-11-27"
     },
     {
@@ -1563,7 +1471,7 @@
         "christmas",
         "free"
       ],
-      "start": "2026-12-04",
+      "start": "2026-12-03",
       "end": "2026-12-13",
       "venue": "Infozentrum am Marienhof (Dachterrasse), Landschaftstraße 7",
       "city": "München",
@@ -1573,7 +1481,7 @@
       "links": {
         "official": "https://www.in-muenchen.de/events/winter-rooftop-am-marienhof-pop-up-christmas.html"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-12-04"
     },
     {
@@ -1595,16 +1503,16 @@
         "food"
       ],
       "start": "2027-01-02T15:00",
-      "end": null,
+      "end": "2027-01-02T23:59",
       "venue": "PRINTHOUSE, Dessauerstraße 10 (Moosach)",
       "city": "München",
       "distance": "city",
-      "price": null,
+      "price": "€4–5",
       "language": "none-needed",
       "links": {
         "official": "https://midnightbazar.de/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-12-04"
     },
     {
@@ -1664,7 +1572,7 @@
       "links": {
         "official": "https://residenztheater.de/en/stuecke/detail/cabaret"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-12-04"
     },
     {
@@ -1750,7 +1658,7 @@
       "links": {
         "official": "https://www.versicherungskammer-kulturstiftung.de/en/kunstfoyer/exhibitions/fashion-br-bruce-gilden-br-martin-parr/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-12-04"
     },
     {
@@ -1778,7 +1686,7 @@
       "links": {
         "official": "https://www.pinakothek-der-moderne.de/en/exhibitions/design-fuer-alle/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-12-04"
     },
     {
@@ -1869,7 +1777,7 @@
       "links": {
         "official": "https://www.muenchner-stadtbibliothek.de/veranstaltungen/details/brettspiele-platz-in-english-39875"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-12-04"
     },
     {
@@ -1898,7 +1806,7 @@
         "official": "https://www.winterfest.at/",
         "tickets": "https://shop.winterfest.at/"
       },
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-11",
       "addedAt": "2026-12-04"
     },
     {
@@ -2029,6 +1937,498 @@
       },
       "verifiedAt": "2026-12-04",
       "addedAt": "2026-12-04"
+    },
+    {
+      "id": "drei-haselnuesse-muenchen-2026-12-27",
+      "titleOriginal": "Drei Haselnüsse für Aschenbrödel - Der Originalfilm mit Live-Orchester",
+      "title": {
+        "zh-TW": "《三顆榛果獻給灰姑娘》電影配現場交響樂團（慕尼黑場）",
+        "en": "Three Wishes for Cinderella – film with live orchestra (Munich)",
+        "de": "Drei Haselnüsse für Aschenbrödel – Der Originalfilm mit Live-Orchester (München)"
+      },
+      "summary": {
+        "zh-TW": "經典捷克聖誕童話電影在大銀幕放映，大型交響樂團現場演奏 Karel Svoboda 的配樂；12/27 11:00 與 15:00、12/30 14:30 共三場，電影為德語配音。",
+        "en": "The Czech Christmas fairy-tale classic on a cinema screen while a large symphony orchestra plays Karel Svoboda's score live; three shows: 27 Dec 11:00 and 15:00, 30 Dec 14:30. Film in German.",
+        "de": "Der Weihnachtsklassiker auf Kinoleinwand, ein großes Symphonieorchester spielt Karel Svobodas Filmmusik live; drei Vorstellungen: 27.12. 11:00 und 15:00, 30.12. 14:30. Film auf Deutsch."
+      },
+      "category": "music",
+      "tags": [
+        "film-score",
+        "film",
+        "christmas"
+      ],
+      "start": "2026-12-27T11:00",
+      "end": "2026-12-30T14:30",
+      "venue": "Isarphilharmonie (Gasteig HP8)",
+      "city": "München",
+      "distance": "city",
+      "price": "from €77",
+      "language": "german-only",
+      "links": {
+        "official": "https://www.mvp.de/muenchen/veranstaltungen/drei-haselnuesse-fuer-aschenbroedel-der-originalfilm-mit-muenchen/",
+        "tickets": "https://www.eventim.de/noapp/event/21161910/"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "drachenzaehmen-in-concert-2027-01-03",
+      "titleOriginal": "Drachenzähmen leicht gemacht - in Concert",
+      "title": {
+        "zh-TW": "《馴龍高手》電影交響音樂會",
+        "en": "How to Train Your Dragon – in Concert",
+        "de": "Drachenzähmen leicht gemacht – in Concert"
+      },
+      "summary": {
+        "zh-TW": "大銀幕放映《馴龍高手》全片，Pilsen 愛樂管弦樂團由 Caleb Young 指揮現場演奏 John Powell 的配樂，主辦方稱為德國首演；1/3、1/4 各一場 15:00，電影為德語版。",
+        "en": "The full How to Train Your Dragon film on screen while the Pilsen Philharmonic Orchestra under Caleb Young plays John Powell's score live – billed as the German premiere of the format; 3 and 4 Jan at 15:00, film in German.",
+        "de": "Der komplette Film auf Leinwand, das Pilsen Philharmonic Orchestra unter Caleb Young spielt John Powells Filmmusik live – laut Veranstalter Deutschlandpremiere; 3. und 4.1. jeweils 15:00, Film auf Deutsch."
+      },
+      "category": "music",
+      "tags": [
+        "film-score",
+        "film"
+      ],
+      "start": "2027-01-03T15:00",
+      "end": "2027-01-04T15:00",
+      "venue": "Isarphilharmonie (Gasteig HP8)",
+      "city": "München",
+      "distance": "city",
+      "price": "from €84.40",
+      "language": "german-only",
+      "links": {
+        "official": "https://www.mvp.de/muenchen/veranstaltungen/drachenzaehmen-leicht-gemacht-in-concert-muenchen/",
+        "tickets": "https://www.eventim.de/noapp/event/21724914/"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "filmmusik-ballett-cuvillies-2027-01-19",
+      "titleOriginal": "Classical Ballet Theater – Filmmusik & Ballett mit Kammerorchester",
+      "title": {
+        "zh-TW": "電影配樂 × 芭蕾（室內樂團現場伴奏）",
+        "en": "Film Music & Ballet with Chamber Orchestra",
+        "de": "Filmmusik & Ballett mit Kammerorchester"
+      },
+      "summary": {
+        "zh-TW": "在洛可可風格的 Cuvilliés 劇院，室內樂團現場演奏《星際效應》、《全面啟動》、《哈利波特》、《星際大戰》、《小鬼當家》等電影配樂，歐洲芭蕾舞團獨舞者隨音樂演出編舞；不放映電影。",
+        "en": "In the rococo Cuvilliés-Theater a live chamber orchestra plays music from Interstellar, Inception, Harry Potter, Star Wars, Home Alone and more while soloists from European ballet companies dance choreographies to it; no film screening.",
+        "de": "Im Cuvilliés-Theater spielt ein Kammerorchester live Musik aus Interstellar, Inception, Harry Potter, Star Wars, Kevin – Allein zu Haus u. a., Solist:innen europäischer Ballettkompanien tanzen dazu; ohne Filmprojektion."
+      },
+      "category": "stage",
+      "tags": [
+        "film-score",
+        "music"
+      ],
+      "start": "2027-01-19T20:00",
+      "end": null,
+      "venue": "Cuvilliés-Theater (Residenz)",
+      "city": "München",
+      "distance": "city",
+      "price": null,
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.in-muenchen.de/events/filmmusik-ballett-mit-kammerorchester.html",
+        "tickets": "https://www.muenchenticket.de/event/filmmusik-and-ballett-mit-kammerorchester-39468/451279"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "coda-nilo-anime-songs-2027-02-23",
+      "titleOriginal": "Central Europe City Tour 2027 – Kazuso Oda a.k.a. Coda Munich Special feat. NILO Acoustic City Pop & Anime Songs",
+      "title": {
+        "zh-TW": "Coda（小田和奏）× NILO 動畫歌曲與 City Pop 原聲之夜",
+        "en": "Coda & NILO – Acoustic City Pop & Anime Songs",
+        "de": "Coda & NILO – Akustische City-Pop- & Anime-Songs"
+      },
+      "summary": {
+        "zh-TW": "慕尼黑日籍創作歌手 NILO 以吉他自彈自唱 City Pop 與動畫歌曲開場；接著是演唱《JoJo 的奇妙冒險》片頭曲〈BLOODY STREAM〉、〈Fighting Gold〉的 Coda 鋼琴自彈自唱個人專場，含新 EP《monologue e.p.》曲目。",
+        "en": "Munich-based Japanese singer-songwriter NILO opens with an acoustic guitar set of City Pop and anime songs, then Coda – singer of the JoJo's Bizarre Adventure openings \"BLOODY STREAM\" and \"Fighting Gold\" – plays a solo piano-and-vocal set incl. songs from his new monologue e.p.",
+        "de": "Die Münchner japanische Singer-Songwriterin NILO eröffnet mit akustischen City-Pop- und Anime-Songs, danach spielt Coda – Sänger der JoJo's-Bizarre-Adventure-Openings „BLOODY STREAM“ und „Fighting Gold“ – ein Solo-Set an Klavier und Gesang, u. a. aus seiner neuen monologue e.p."
+      },
+      "category": "asia",
+      "tags": [
+        "anime",
+        "music"
+      ],
+      "start": "2027-02-23T19:00",
+      "end": "2027-02-23T22:00",
+      "venue": "Einstein Kultur",
+      "city": "München",
+      "distance": "city",
+      "price": null,
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.tickettailor.com/events/officenilo/2500794"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "taste-munich-2027",
+      "titleOriginal": "Taste Munich 2027",
+      "title": {
+        "zh-TW": "Taste Munich 2027 美食節",
+        "en": "Taste Munich 2027 food festival",
+        "de": "Taste Munich 2027"
+      },
+      "summary": {
+        "zh-TW": "為期三週的美食節，在城中各餐廳與特別場地舉辦約 55 場需購票的晚宴、主廚餐會與工作坊（如 Lucki Maurer 肉品大師課、Hellabrunn 動物園夜遊晚餐、啤酒配威士忌品飲）；2/20 以多位主廚料理站、生蠔吧與調酒的開幕派對揭幕（€199 起）。",
+        "en": "Three-week food festival with ~55 ticketed dinners, chef's tables and workshops around town (e.g. a Lucki Maurer meat masterclass, a Hellabrunn zoo night tour with dinner, beer-meets-whisky tasting); opens 20 Feb with a kitchen party of chef stations, oyster bar and cocktails (from €199).",
+        "de": "Dreiwöchiges Genussfestival mit rund 55 Ticket-Events in der ganzen Stadt – Dinner, Chef's Tables, Workshops (z. B. Lucki Maurer „Meat the Master“, Tierpark-Nachtführung mit Dinner, Bier trifft Whisky); Auftakt am 20.2. mit Kitchen-Party, Austernbar und Cocktails (ab 199 €)."
+      },
+      "category": "festival",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-02-20T18:00",
+      "end": "2027-03-14",
+      "venue": "Various restaurants & venues (opening: Chef's Kitchen)",
+      "city": "München",
+      "distance": "city",
+      "price": null,
+      "language": "unknown",
+      "links": {
+        "official": "https://www.taste-munich.de/",
+        "tickets": "https://taste-munich.ticketbro.com/de"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "starkbierfest-loewenbraeukeller-2027",
+      "titleOriginal": "Strong Beer Festival 2027",
+      "title": {
+        "zh-TW": "Löwenbräukeller 烈啤酒節",
+        "en": "Strong Beer Festival at Löwenbräukeller",
+        "de": "Starkbierfest im Löwenbräukeller"
+      },
+      "summary": {
+        "zh-TW": "Löwenbräukeller 大廳的烈啤酒季：Triumphator 雙倍勃克啤酒、巴伐利亞料理（烤雞、炸肉排、Kaiserschmarrn 鬆餅）與 Oktoberfestband 現場演奏；週四至週六晚間，需預訂座位與套餐（€9–51/人）。",
+        "en": "Strong-beer season in the Löwenbräukeller hall: Triumphator doppelbock, Bavarian food (roast chicken, schnitzel, Kaiserschmarrn) and live music by the Oktoberfestband; Thu–Sat evenings, table booking with a menu required (€9–51 p.p.).",
+        "de": "Starkbierzeit im Löwenbräukeller: Triumphator-Doppelbock, bayerische Schmankerl (Hendl, Schnitzel, Kaiserschmarrn) und Live-Musik der Oktoberfestband im Festsaal; Do–Sa abends, nur mit Tischreservierung und Menü (9–51 € p. P.)."
+      },
+      "category": "festival",
+      "tags": [
+        "food",
+        "music"
+      ],
+      "start": "2027-02-12T18:00",
+      "end": "2027-03-20",
+      "venue": "Löwenbräukeller",
+      "city": "München",
+      "distance": "city",
+      "price": "€9–51 menu + €5 booking fee",
+      "language": "none-needed",
+      "links": {
+        "official": "https://loewenbraeukeller.com/en/house-events/strong-beer-festival.html",
+        "tickets": "https://shop.snapticket.de/seller/loewenbraeukeller-muenchen-hl2i/s/MdoJG8cY"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "muenchen-narrisch-2027",
+      "titleOriginal": "München narrisch 2027: der Straßenfasching in der Altstadt",
+      "title": {
+        "zh-TW": "慕尼黑街頭嘉年華 München narrisch",
+        "en": "München narrisch – street carnival in the old town",
+        "de": "München narrisch – Straßenfasching in der Altstadt"
+      },
+      "summary": {
+        "zh-TW": "嘉年華最後三天，老城步行區（Marienplatz、Stachus 設舞台）有 DJ、樂團、舞蹈學校表演與 Narrhalla 遊行，市場攤商與餐廳擺出從巴伐利亞經典到甜點的小吃攤；免費入場，2027 節目尚待公布。",
+        "en": "The last three days of Fasching in the pedestrian zone with stages at Marienplatz and Stachus: DJs, bands, dance schools, Narrhalla parades, plus food stalls by market traders and Munich innkeepers from hearty classics to sweets; free, 2027 programme still to come.",
+        "de": "Die letzten drei Faschingstage in der Fußgängerzone mit Bühnen am Marienplatz und Stachus: DJs, Bands, Tanzschulen, Narrhalla-Auftritte, dazu Essensstände von Marktleuten, Schaustellern und Wirten; Eintritt frei, Programm 2027 folgt."
+      },
+      "category": "festival",
+      "tags": [
+        "free",
+        "food",
+        "music"
+      ],
+      "start": "2027-02-07",
+      "end": "2027-02-09",
+      "venue": "Fußgängerzone (Marienplatz – Stachus)",
+      "city": "München",
+      "distance": "city",
+      "price": "Free",
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.muenchen.de/veranstaltungen/muenchen-narrisch-2027"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "food-and-life-2027",
+      "titleOriginal": "FOOD & LIFE",
+      "title": {
+        "zh-TW": "FOOD & LIFE 美食生活展",
+        "en": "FOOD & LIFE food fair",
+        "de": "FOOD & LIFE"
+      },
+      "summary": {
+        "zh-TW": "慕尼黑展覽中心的春季美食生活展：烹飪舞台、餐車區、試吃，以及釀酒師、蒸餾廠、咖啡烘焙、巧克力職人與肉舖的在地特產攤位，另有新創區與 #foodchanger 獎；票價尚未公布。",
+        "en": "Spring food & drink fair at Messe München: cooking stage, food trucks, tastings and regional specialities from brewers, distillers, roasters, chocolatiers and butchers, plus a start-up area with the #foodchanger award; ticket prices not out yet.",
+        "de": "Frühjahrsmesse für Essen und Trinken in der Messe München: Kochbühne, Foodtrucks, Verkostungen und regionale Spezialitäten von Brauern, Brennern, Röstern, Chocolatiers und Metzgern, dazu Start-up-Area mit #foodchanger AWARD; Ticketpreise noch offen."
+      },
+      "category": "festival",
+      "tags": [
+        "food",
+        "market"
+      ],
+      "start": "2027-03-10",
+      "end": "2027-03-14",
+      "venue": "Messe München",
+      "city": "München",
+      "distance": "city",
+      "price": null,
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.food-life.de/"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "can-you-imagine-bauhaus-pdm-2026",
+      "titleOriginal": "Can You Imagine? Zu Gast am Bauhaus | Florence Henri und Alfred Ehrhardt",
+      "title": {
+        "zh-TW": "Can You Imagine？包浩斯攝影：Florence Henri 與 Alfred Ehrhardt",
+        "en": "Can You Imagine? Guests at the Bauhaus – Florence Henri & Alfred Ehrhardt",
+        "de": "Can You Imagine? Zu Gast am Bauhaus – Florence Henri und Alfred Ehrhardt"
+      },
+      "summary": {
+        "zh-TW": "現代藝術陳列館的攝影展，展出兩位曾在德紹包浩斯學習的攝影師 Florence Henri 與 Alfred Ehrhardt 的作品，例如 Henri 1928 年的鏡面構成〈Komposition II〉；12/11 開幕。",
+        "en": "Photography by two Bauhaus Dessau alumni, Florence Henri and Alfred Ehrhardt – e.g. Henri's mirror composition \"Komposition II\" (1928) – at the Pinakothek der Moderne; opens 11 Dec.",
+        "de": "Fotografien der beiden Bauhaus-Dessau-Gäste Florence Henri und Alfred Ehrhardt – etwa Henris Spiegelkomposition „Komposition II“ (1928) – in der Pinakothek der Moderne; ab 11.12."
+      },
+      "category": "exhibition",
+      "tags": [],
+      "start": "2026-12-11",
+      "end": "2027-04-25",
+      "venue": "Pinakothek der Moderne",
+      "city": "München",
+      "distance": "city",
+      "price": "€10 (reduced €7), Sun €1",
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.pinakothek-der-moderne.de/ausstellungen/can-you-imagine-zu-gast-am-bauhaus-florence-henri-und-alfred-ehrhardt/",
+        "tickets": "https://pinakothek.shop/#/tickets/time?museum_id=3&group=day"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "in-my-head-brandhorst-2026",
+      "titleOriginal": "In My Head. Künstlerische Positionen der Gegenwart",
+      "title": {
+        "zh-TW": "In My Head：當代藝術群展",
+        "en": "In My Head – Contemporary Artistic Positions",
+        "de": "In My Head. Künstlerische Positionen der Gegenwart"
+      },
+      "summary": {
+        "zh-TW": "布蘭德霍斯特美術館當代群展，展出 Nicole Eisenman、Jana Euler、Louis Fratino、LaToya Ruby Frazier、Deana Lawson、Martine Syms、Wolfgang Tillmans 與 Kara Walker 的作品（含 Walker 九件、多為 2025 年新作）；有德語與英語導覽。",
+        "en": "Group show of contemporary art at Museum Brandhorst with Nicole Eisenman, Jana Euler, Louis Fratino, LaToya Ruby Frazier, Deana Lawson, Martine Syms, Wolfgang Tillmans and Kara Walker (nine Walker works, several from 2025); guided tours in German and English.",
+        "de": "Gruppenausstellung mit Nicole Eisenman, Jana Euler, Louis Fratino, LaToya Ruby Frazier, Deana Lawson, Martine Syms, Wolfgang Tillmans und Kara Walker (neun Werke Walkers, mehrere von 2025); Führungen auf Deutsch und Englisch."
+      },
+      "category": "exhibition",
+      "tags": [],
+      "start": "2026-10-30",
+      "end": "2027-05-30",
+      "venue": "Museum Brandhorst",
+      "city": "München",
+      "distance": "city",
+      "price": "€7 (reduced €5), Sun €1",
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.museum-brandhorst.de/ausstellungen/in-my-head/",
+        "tickets": "https://pinakothek.shop/#/tickets/time?museum_id=4&group=day"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "werner-herzog-filmpreis-2026-12-18",
+      "titleOriginal": "Werner Herzog Film Award 2026",
+      "title": {
+        "zh-TW": "2026 Werner Herzog 電影獎頒獎與放映",
+        "en": "Werner Herzog Film Award 2026 – ceremony & screening",
+        "de": "Werner-Herzog-Filmpreis 2026 – Verleihung & Screening"
+      },
+      "summary": {
+        "zh-TW": "Werner Herzog 電影獎頒給 Jack Weisman 與 Gabriela Osio Vanden 的紀錄片《NUISANCE BEAR》（2026 日舞影展評審團大獎），頒獎後放映全片，並由兩位導演與 Werner Herzog 現場對談；票數有限，頁面未註明語言。",
+        "en": "The Werner Herzog Film Award goes to Jack Weisman and Gabriela Osio Vanden for the documentary NUISANCE BEAR (Sundance 2026 Grand Jury Prize); ceremony, screening, then a live talk with the filmmakers and Werner Herzog; limited tickets, language not stated.",
+        "de": "Der Werner-Herzog-Filmpreis geht an Jack Weisman und Gabriela Osio Vanden für den Dokumentarfilm NUISANCE BEAR (Sundance 2026, Grand Jury Prize); Verleihung, Vorführung und Gespräch mit den Filmschaffenden und Werner Herzog; begrenzte Tickets, Sprache nicht angegeben."
+      },
+      "category": "stage",
+      "tags": [
+        "film"
+      ],
+      "start": "2026-12-18T19:00",
+      "end": null,
+      "venue": "Filmmuseum München",
+      "city": "München",
+      "distance": "city",
+      "price": null,
+      "language": "unknown",
+      "links": {
+        "official": "https://www.wernerherzog.org/en/werner-herzog-stiftung-filmpreis-2026.html"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "koenig-lear-residenztheater-2026-12",
+      "titleOriginal": "König Lear",
+      "title": {
+        "zh-TW": "莎士比亞《李爾王》（英文字幕場）",
+        "en": "King Lear (English surtitles)",
+        "de": "König Lear (mit englischen Übertiteln)"
+      },
+      "summary": {
+        "zh-TW": "Elsa-Sophie Jach 執導的莎士比亞《李爾王》新製作（2026 年 10 月首演），長約 3 小時 10 分；12/23 與 1/12 兩場附英文字幕（其他場次無）。",
+        "en": "Elsa-Sophie Jach's new production of Shakespeare's King Lear (premiered Oct 2026), approx. 3 h 10 min; English surtitles only on 23 Dec and 12 Jan.",
+        "de": "Elsa-Sophie Jachs Neuinszenierung von Shakespeares König Lear (Premiere Oktober 2026), ca. 3 h 10 min; englische Übertitel nur am 23.12. und 12.1."
+      },
+      "category": "stage",
+      "tags": [],
+      "start": "2026-12-23T19:00",
+      "end": "2027-01-12T19:00",
+      "venue": "Residenztheater",
+      "city": "München",
+      "distance": "city",
+      "price": "€11–79 (under 30: €10)",
+      "language": "en-subs",
+      "links": {
+        "official": "https://www.residenztheater.de/en/stuecke/detail/koenig-lear"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "romeo-und-julia-gaertnerplatz-2027-03",
+      "titleOriginal": "Romeo und Julia",
+      "title": {
+        "zh-TW": "古諾歌劇《羅密歐與茱麗葉》",
+        "en": "Gounod: Roméo et Juliette (opera)",
+        "de": "Gounod: Romeo und Julia (Oper)"
+      },
+      "summary": {
+        "zh-TW": "嘉特納廣場劇院推出古諾歌劇《羅密歐與茱麗葉》新製作，法文演唱、附德文與英文字幕，14 歲以上；3/5 首演，另有 3/7、3/10、3/12、3/14 等場次（2/17 有首演前導覽活動）。",
+        "en": "New production of Gounod's opera Roméo et Juliette at the Gärtnerplatztheater, sung in French with German and English surtitles, age 14+; premiere 5 Mar, further dates 7, 10, 12, 14 Mar and later (preview event 17 Feb).",
+        "de": "Neuproduktion von Gounods Oper am Gärtnerplatztheater, in französischer Sprache mit deutschen und englischen Übertiteln, ab 14; Premiere 5.3., weitere Termine 7., 10., 12., 14.3. u. a. („Premierenfieber“ am 17.2.)."
+      },
+      "category": "stage",
+      "tags": [
+        "music"
+      ],
+      "start": "2027-03-05T19:30",
+      "end": "2027-03-14T18:00",
+      "venue": "Staatstheater am Gärtnerplatz",
+      "city": "München",
+      "distance": "city",
+      "price": null,
+      "language": "en-subs",
+      "links": {
+        "official": "https://www.gaertnerplatztheater.de/de/produktionen/romeo-und-julia.html"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "kokubu-drums-of-japan-rosenheim-2027-03-11",
+      "titleOriginal": "KOKUBU - The Drums of Japan - \"INFINITY\"-Tour 2027",
+      "title": {
+        "zh-TW": "KOKUBU 日本太鼓「INFINITY」巡演（Rosenheim）",
+        "en": "KOKUBU – The Drums of Japan \"INFINITY\" tour (Rosenheim)",
+        "de": "KOKUBU – The Drums of Japan „INFINITY“-Tour (Rosenheim)"
+      },
+      "summary": {
+        "zh-TW": "日本太鼓團 KOKUBU 以《古事記》神話為題的新演出，結合太鼓、尺八、三味線、箏、歌唱與舞者；在 Rosenheim 文化會議中心，距慕尼黑約 1 小時火車。",
+        "en": "Japanese taiko ensemble KOKUBU's new show based on the Kojiki myths, combining taiko with shakuhachi, shamisen, koto, vocals and dancers; at the Rosenheim congress centre, about 1 h by train from Munich.",
+        "de": "Neue Show des Taiko-Ensembles KOKUBU nach den Mythen des Kojiki – Taiko mit Shakuhachi, Shamisen, Koto, Gesang und Tanz; im Kultur + Kongress Zentrum Rosenheim, ca. 1 h mit dem Zug."
+      },
+      "category": "asia",
+      "tags": [
+        "music"
+      ],
+      "start": "2027-03-11T20:00",
+      "end": null,
+      "venue": "Kultur + Kongress Zentrum",
+      "city": "Rosenheim",
+      "distance": "daytrip",
+      "price": "from €53.40",
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.mvp.de/bayern/veranstaltungen/kokubu-the-drums-of-japan-infinity-tour-2027-rosenheim/",
+        "tickets": "https://www.eventim.de/noapp/event/20987289/"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "tcg-convention-spring-2027",
+      "titleOriginal": "TCG Convention 2027 – Spring Break Edition",
+      "title": {
+        "zh-TW": "集換式卡牌大會 TCG Convention 春季場",
+        "en": "TCG Convention 2027 – Spring Break Edition",
+        "de": "TCG Convention 2027 – Spring Break Edition"
+      },
+      "summary": {
+        "zh-TW": "超過 200 個攤位買賣交換寶可夢、One Piece、遊戲王、Lorcana、Magic 等集換式卡牌，另有開包對決、Cosplay 比賽與卡牌鑑定服務；兩天 10:00–18:00。",
+        "en": "200+ dealer tables for Pokémon, One Piece, Yu-Gi-Oh!, Lorcana, Magic and Topps cards – buying, trading and grading – plus pack battles and a cosplay contest; both days 10:00–18:00.",
+        "de": "Über 200 Händlertische für Pokémon, One Piece, Yu-Gi-Oh!, Lorcana, Magic und Topps – Kaufen, Tauschen, Grading – dazu Pack-Battles und Cosplay-Contest; beide Tage 10–18 Uhr."
+      },
+      "category": "gaming",
+      "tags": [
+        "convention",
+        "market"
+      ],
+      "start": "2027-02-27T10:00",
+      "end": "2027-02-28T18:00",
+      "venue": "MTC World of Fashion, Haus 1",
+      "city": "München",
+      "distance": "city",
+      "price": "€20/day, weekend €30",
+      "language": "none-needed",
+      "links": {
+        "official": "https://tickets.tcgultimate.de/spring-card-convention-2027"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "winterleuchten-berchtesgaden-2027-02-05",
+      "titleOriginal": "Sagenhaftes Winterleuchten 2027",
+      "title": {
+        "zh-TW": "Berchtesgaden 冬季燈光節",
+        "en": "Winter light festival in Berchtesgaden",
+        "de": "Sagenhaftes Winterleuchten Berchtesgaden"
+      },
+      "summary": {
+        "zh-TW": "Berchtesgaden 老城一晚限定的燈光節：建築立面投影與燈光裝置、高蹺藝人、街頭小吃、DJ，19:00 機器人表演、20:30 LED 秀，另有免費傳說故事朗讀。",
+        "en": "One-night light festival in Berchtesgaden's old town: illuminated façades and light installations, stilt walkers, street food and a DJ, robot show at 19:00 and LED show at 20:30, plus free legend readings.",
+        "de": "Ein Abend Lichtkunst in der Berchtesgadener Altstadt: beleuchtete Fassaden und Installationen, Stelzenläufer, Streetfood, DJ, Roboter-Show um 19:00 und LED-Show um 20:30, dazu kostenlose Sagenlesungen."
+      },
+      "category": "nearby",
+      "tags": [
+        "food"
+      ],
+      "start": "2027-02-05T16:00",
+      "end": "2027-02-05T22:00",
+      "venue": "Historic centre",
+      "city": "Berchtesgaden",
+      "distance": "daytrip",
+      "price": null,
+      "language": "none-needed",
+      "links": {
+        "official": "https://www.berchtesgaden.de/veranstaltungen/sagenhaftes-winterleuchten-2027"
+      },
+      "verifiedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
     }
   ]
 }
